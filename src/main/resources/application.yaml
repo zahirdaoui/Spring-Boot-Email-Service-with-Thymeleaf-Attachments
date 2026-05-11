@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: emailSend
+  mail:
+    host: MAIL_HOST
+    port: MAIL_PORT:2525}
+    username: MAIL_USERNAME
+    password: MAIL_PASSWORD
+    properties:
+      mail:
+        smtp:
+          auth: MAIL_SMTP_AUTH
+          starttls:
+            enable: MAIL_SMTP_STARTTLS_ENABLE
+
+  servlet:
+    multipart:
+      max-file-size: MAX_FILE_SIZE
+      max-request-size: MAX_REQUEST_SIZE
+ 
